@@ -1,0 +1,14 @@
+{
+  "smoothing": 0.20,
+  "sensitivity": 2.07,
+  "camera_index": 1,
+  "active_box": [
+    2,
+    7,
+    636,
+    468
+  ],
+  "click_distance": 97,
+  "scroll_threshold": 40,
+  "use_raw_move": true
+}
